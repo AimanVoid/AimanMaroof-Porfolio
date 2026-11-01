@@ -45,7 +45,7 @@ const projects = [
   },
   {
     number: "02",
-    name: "HappyBites",
+    name: "happyBites",
     type: "Full-stack · E-commerce",
     description:
       "An e-commerce concept for human and pet food, bringing product discovery, cart experiences and a practical ordering flow together.",
