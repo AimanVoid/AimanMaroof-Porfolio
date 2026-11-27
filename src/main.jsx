@@ -356,7 +356,7 @@ function App() {
               <div>
                 <span className="timeline-date">CURRENT</span>
                 <h4>
-                  Web Development Trainer · Bahria College (EAB-2), through
+                  Web Development Trainer · Bahria College,
                   Saylani IT
                 </h4>
                 <p>
