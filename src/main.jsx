@@ -158,11 +158,10 @@ function App() {
               <span className="status-dot" /> OPEN TO THE RIGHT OPPORTUNITIES
             </div>
             <h1>
-              Building with code.
-              <br />
-              <span className="gradient-text">Growing through</span>
-              <br />
-              what I share.
+              Hi, I'm
+              {/* <br /> */}
+              <span className="gradient-text"> Aiman.</span>
+              
             </h1>
             <p className="hero-lede">
               I'm Aiman Maroof — a Full-Stack Developer and Tech Educator who
@@ -249,29 +248,20 @@ function App() {
           <div className="about-grid">
             <div>
               <h2>
-                More than the
-                <br />
-                <span className="gradient-text">lines of code.</span>
-              </h2>
+  Crafting Modern
+  <br />
+  <span className="gradient-text">Web Experiences.</span>
+</h2>
             </div>
             <div className="about-content">
               <p className="large-copy">
-                I'm an undergraduate BS Computer Science student at the
-                University of Karachi (4th semester), developer and educator
-                interested in how technology can solve problems, create
-                opportunities and bring people together.
+               I'm a Full-Stack Web Developer and BS Computer Science undergraduate at the University of Karachi, specializing in building modern, responsive websites with a focus on functionality and user-centered design.
               </p>
               <p>
-                My work sits at the intersection of building and explaining. I
-                develop web applications across the frontend and backend, teach
-                web development, and create educational content through{" "}
-                <strong>Aiman's IT Zone</strong>.
+                Alongside development, I work as a Web Development Trainer and create educational content through <strong>Aiman's IT Zone</strong>.
               </p>
               <p>
-                I value curiosity, thoughtful execution and sharing what I
-                learn. I don't want to just use technology — I want to
-                understand it, build with it, and help more people find their
-                way into it.
+                My goal is to build a strong identity in tech, create meaningful digital products, and turn innovative ideas into reality.
               </p>
               <div className="about-facts">
                 <div>
@@ -653,7 +643,7 @@ function App() {
             <span>AIMAN MAROOF</span>
           </a>
           <span>
-            Designed to reflect the work, the learning and what's next.
+            A showcase of my development work, technical expertise, and ongoing growth.
           </span>
           <span>© {new Date().getFullYear()} Aiman Maroof</span>
         </div>
